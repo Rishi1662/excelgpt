@@ -1,0 +1,8 @@
+google-adk
+google-generativeai
+streamlit
+pandas
+plotly
+openpyxl
+python-dotenv
+matplotlib
